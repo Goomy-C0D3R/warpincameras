@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "warpingcameras:block/photo_album"
+    },
+    "open=true": {
+      "model": "warpingcameras:block/photo_album_open"
+    }
+  }
+}

@@ -1,0 +1,198 @@
+[29Nov2026 21:26:59.707] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientdev, --version, 21.1.249, --assetIndex, 17, --assetsDir, C:\\Users\\Itzis\\.gradle\\caches\\neoformruntime\\assets, --gameDir, ., --fml.fmlVersion, 4.0.44, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.249, --fml.neoFormVersion, 20240808.144430]
+[29Nov2026 21:26:59.714] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.12.1+1-LTS
+[29Nov2026 21:26:59.716] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.12.1 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[29Nov2026 21:27:00.129] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[29Nov2026 21:27:00.693] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[29Nov2026 21:27:01.400] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[29Nov2026 21:27:02.094] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/Itzis/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/2af2f021d8e02a0220dc27a7a72b4666d66d44ca/sponge-mixin-0.15.2+mixin.0.8.7.jar%23138!/ Service=ModLauncher Env=CLIENT
+[29Nov2026 21:27:02.906] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) UHD Graphics GL version 4.6.0 - Build 31.0.101.2115, Intel
+[29Nov2026 21:27:05.660] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[29Nov2026 21:27:05.670] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.249 (neoforge)
+		Warping Cameras 1.0.0 (warpingcameras)
+[29Nov2026 21:27:10.092] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientdev' with arguments [--version, 21.1.249, --gameDir, ., --assetsDir, C:\Users\Itzis\.gradle\caches\neoformruntime\assets, --assetIndex, 17]
+[29Nov2026 21:27:17.343] [pool-7-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[29Nov2026 21:27:36.119] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[29Nov2026 21:27:36.122] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[29Nov2026 21:27:36.129] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[29Nov2026 21:27:36.133] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[29Nov2026 21:27:36.136] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[29Nov2026 21:27:37.545] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 21268 milliseconds
+[29Nov2026 21:27:37.853] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Itzis/OneDrive/Documents/potentialproject/build/moddev/artifacts/neoforge-21.1.249.jar%23189!/assets/.mcassetsroot' uses unexpected schema
+[29Nov2026 21:27:37.857] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Itzis/OneDrive/Documents/potentialproject/build/moddev/artifacts/neoforge-21.1.249.jar%23189!/data/.mcassetsroot' uses unexpected schema
+[29Nov2026 21:27:37.956] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[29Nov2026 21:27:37.981] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[29Nov2026 21:27:38.499] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[29Nov2026 21:27:39.577] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.249, for MC 1.21.1
+[29Nov2026 21:27:39.667] [modloading-worker-0/INFO] [com.itzis.warpingcameras.WarpingCameras/]: WarpingCameras: loaded
+[29Nov2026 21:27:42.297] [Render thread/INFO] [net.neoforged.neoforge.gametest.GameTestHooks/]: Enabled Gametest Namespaces: [warpingcameras]
+[29Nov2026 21:27:43.038] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/warpingcameras, mod/neoforge
+[29Nov2026 21:27:43.854] [Worker-Main-2/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[29Nov2026 21:27:44.828] [Worker-Main-2/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[29Nov2026 21:27:50.998] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[29Nov2026 21:27:51.001] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[29Nov2026 21:27:51.410] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Speakers (Realtek(R) Audio)
+[29Nov2026 21:27:51.412] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[29Nov2026 21:27:51.729] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
+[29Nov2026 21:27:53.871] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[29Nov2026 21:27:54.049] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[29Nov2026 21:27:54.364] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[29Nov2026 21:27:54.673] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[29Nov2026 21:27:58.931] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[29Nov2026 21:27:59.168] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[29Nov2026 21:27:59.270] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[29Nov2026 21:27:59.456] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[29Nov2026 21:28:00.148] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[29Nov2026 21:28:00.572] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[29Nov2026 21:28:00.590] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[29Nov2026 21:28:00.598] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[29Nov2026 21:28:00.600] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/gui.png-atlas
+[29Nov2026 21:28:01.629] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[29Nov2026 21:28:03.457] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[29Nov2026 21:41:05.536] [Render thread/WARN] [net.neoforged.neoforge.common.CommonHooks/WP]: The following mods have version differences that were not resolved:
+snapshot (version 0.1.0 -> MISSING)
+Things may not work well.
+[29Nov2026 21:41:09.052] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1295 recipes
+[29Nov2026 21:41:09.579] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1404 advancements
+[29Nov2026 21:41:10.876] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[29Nov2026 21:41:10.877] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[29Nov2026 21:41:15.147] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[29Nov2026 21:41:15.507] [Server thread/ERROR] [net.minecraft.world.level.chunk.storage.ChunkSerializer/]: Recoverable errors when loading section [0, 3, -2]: (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: snapshot:photo_album -> using default)
+[29Nov2026 21:41:15.512] [Server thread/ERROR] [net.minecraft.world.level.chunk.storage.ChunkSerializer/]: Recoverable errors when loading section [0, 4, -2]: (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: snapshot:photo_frame -> using default)
+[29Nov2026 21:41:15.526] [Server thread/ERROR] [net.minecraft.world.level.chunk.storage.ChunkSerializer/]: Recoverable errors when loading section [0, 3, -1]: (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: snapshot:photo_frame -> using default); (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: snapshot:photo_album -> using default); (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: snapshot:photo_frame -> using default); (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: snapshot:photo_frame -> using default); (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: snapshot:photo_frame -> using default)
+[29Nov2026 21:41:15.527] [Server thread/ERROR] [net.minecraft.world.level.chunk.storage.ChunkSerializer/]: Recoverable errors when loading section [0, 4, -1]: (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: snapshot:photo_frame -> using default); (Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: snapshot:photo_frame -> using default)
+[29Nov2026 21:41:16.056] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[29Nov2026 21:41:16.100] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[29Nov2026 21:41:16.135] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_frame
+[29Nov2026 21:41:16.137] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_album
+[29Nov2026 21:41:16.145] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_frame
+[29Nov2026 21:41:16.146] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_frame
+[29Nov2026 21:41:16.147] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_album
+[29Nov2026 21:41:16.148] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_frame
+[29Nov2026 21:41:16.149] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_frame
+[29Nov2026 21:41:16.149] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_frame
+[29Nov2026 21:41:16.150] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_frame
+[29Nov2026 21:41:16.150] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_frame
+[29Nov2026 21:41:16.153] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_frame
+[29Nov2026 21:41:16.154] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_frame
+[29Nov2026 21:41:16.154] [Server thread/WARN] [net.minecraft.world.level.block.entity.BlockEntity/]: Skipping BlockEntity with id snapshot:photo_frame
+[29Nov2026 21:41:16.338] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 1168 ms
+[29Nov2026 21:41:16.343] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[29Nov2026 21:41:16.645] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[29Nov2026 21:41:19.136] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: snapshot:photo_frame'
+[29Nov2026 21:41:19.137] [Server thread/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: snapshot:photo_album'
+[29Nov2026 21:41:19.143] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:dff7dcb0] logged in with entity id 25 at (-61.86873574114719, 73.88351503036074, 76.38416597434913)
+[29Nov2026 21:41:19.381] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev joined the game
+[29Nov2026 21:41:20.354] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 12 advancements
+[29Nov2026 21:41:21.514] [entity-deserializer/ERROR] [net.minecraft.world.item.ItemStack/]: Tried to load invalid item: 'No component with type: 'snapshot:camera_photos'; No component with type: 'snapshot:camera_photos'; No component with type: 'snapshot:camera_charges'; No component with type: 'snapshot:camera_charges' missed input: {"snapshot:camera_charges":11,"snapshot:camera_photos":[{dimension:"minecraft:overworld",id:"b1550b63-d3b0-4581-a5b5-484a2a5f2b9b",pitch:10.650019f,timestamp:1796015552920L,x:10.906919236193378d,y:77.61250058593893d,yaw:20.100105f,z:16.497440740486876d},{dimension:"minecraft:overworld",id:"7d6c595b-3d6e-457d-8261-87cb6e63fe28",pitch:10.650019f,timestamp:1796015553646L,x:9.991889127111724d,y:80.98750071972933d,yaw:20.100105f,z:19.43767555462841d},{dimension:"minecraft:overworld",id:"9e8ad6f3-f19a-4da1-8e02-c19c1d9d1ed9",pitch:10.650019f,timestamp:1796015553667L,x:9.991889127111724d,y:80.98750071972933d,yaw:20.100105f,z:19.43767555462841d},{dimension:"minecraft:overworld",id:"edad31c4-5f00-47c4-86c5-67340a977f47",pitch:12.150019f,timestamp:1796015555564L,x:8.797087058542141d,y:81.54433203785258d,yaw:21.900105f,z:22.71354004889469d},{dimension:"minecraft:overworld",id:"a6e3436e-2bb7-47c7-a848-044392b78cf6",pitch:12.150019f,timestamp:1796015555623L,x:8.797087058542141d,y:81.54433203785258d,yaw:21.900105f,z:22.71354004889469d},{dimension:"minecraft:overworld",id:"4629f503-7f56-4c97-b380-5ca785007f08",pitch:12.150019f,timestamp:1796015555634L,x:8.797087058542141d,y:81.54433203785258d,yaw:21.900105f,z:22.71354004889469d},{dimension:"minecraft:overworld",id:"0ed672ab-24cf-445b-8f09-a47829d95e80",pitch:12.150019f,timestamp:1796015555667L,x:8.797087058542141d,y:81.54433203785258d,yaw:21.900105f,z:22.71354004889469d},{dimension:"minecraft:overworld",id:"a913f96f-d83f-424f-b55b-0d311787b2c6",pitch:12.150019f,timestamp:1796015555690L,x:8.797087058542141d,y:81.54433203785258d,yaw:21.900105f,z:22.71354004889469d},{dimension:"minecraft:overworld",id:"16a73545-193d-4102-b07c-90d41ed37071",pitch:12.150019f,timestamp:1796015556349L,x:7.09212067619129d,y:81.54433203785258d,yaw:21.900105f,z:27.073703981605473d},{dimension:"minecraft:overworld",id:"4f405c31-9215-4fe6-a812-4916bb36c9e6",pitch:13.650019f,timestamp:1796015558906L,x:3.323625920407103d,y:81.54433203785258d,yaw:20.550106f,z:36.84825723566965d}]}; Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: snapshot:elite_camera'
+[29Nov2026 21:41:21.529] [Server thread/WARN] [net.minecraft.server.level.ServerEntity/]: Fetching packet for removed entity ItemEntity['Air'/92, l='ServerLevel[New World]', x=-45.96, y=57.47, z=66.60, removed=DISCARDED]
+[29Nov2026 21:41:24.069] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: minecraft:entity.salmon.ambient
+[29Nov2026 21:41:27.825] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2027ms or 40 ticks behind
+[29Nov2026 21:41:28.076] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Set the time to 1000]
+[29Nov2026 21:41:28.260] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set the time to 1000
+[29Nov2026 21:42:09.404] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Villager'/423, l='ServerLevel[New World]', x=-208.90, y=65.00, z=267.30] died, message: 'Villager suffocated in a wall'
+[29Nov2026 21:42:09.464] [Render thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Villager'/423, l='ClientLevel', x=-208.90, y=65.00, z=267.30] died, message: 'Villager died'
+[29Nov2026 21:42:22.132] [IO-Worker-3/ERROR] [net.minecraft.Util/]: Caught exception in thread Thread[#66,IO-Worker-3,5,main]
+java.lang.OutOfMemoryError: Out of stack space.
+	at MC-BOOTSTRAP/org.lwjgl@3.3.3+5/org.lwjgl.system.MemoryStack.nmalloc(MemoryStack.java:322) ~[lwjgl-3.3.3.jar%23183!/:build 5]
+	at MC-BOOTSTRAP/org.lwjgl@3.3.3+5/org.lwjgl.system.MemoryStack.malloc(MemoryStack.java:377) ~[lwjgl-3.3.3.jar%23183!/:build 5]
+	at TRANSFORMER/minecraft@1.21.1/com.mojang.blaze3d.platform.NativeImage.read(NativeImage.java:127) ~[neoforge-21.1.249.jar%23189!/:?]
+	at TRANSFORMER/warpingcameras@1.0.0/com.itzis.warpingcameras.client.ClientPhotoCache.lambda$decode$1(ClientPhotoCache.java:111) ~[%23191!/:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[29Nov2026 21:44:50.801] [IO-Worker-5/ERROR] [net.minecraft.Util/]: Caught exception in thread Thread[#77,IO-Worker-5,5,main]
+java.lang.OutOfMemoryError: Out of stack space.
+	at MC-BOOTSTRAP/org.lwjgl@3.3.3+5/org.lwjgl.system.MemoryStack.nmalloc(MemoryStack.java:322) ~[lwjgl-3.3.3.jar%23183!/:build 5]
+	at MC-BOOTSTRAP/org.lwjgl@3.3.3+5/org.lwjgl.system.MemoryStack.malloc(MemoryStack.java:377) ~[lwjgl-3.3.3.jar%23183!/:build 5]
+	at TRANSFORMER/minecraft@1.21.1/com.mojang.blaze3d.platform.NativeImage.read(NativeImage.java:127) ~[neoforge-21.1.249.jar%23189!/:?]
+	at TRANSFORMER/warpingcameras@1.0.0/com.itzis.warpingcameras.client.ClientPhotoCache.lambda$decode$1(ClientPhotoCache.java:111) ~[%23191!/:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[29Nov2026 21:45:07.401] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[29Nov2026 21:45:07.533] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29Nov2026 21:45:07.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29Nov2026 21:45:07.629] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29Nov2026 21:45:10.549] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[29Nov2026 21:45:10.579] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29Nov2026 21:45:10.604] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29Nov2026 21:45:10.606] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29Nov2026 21:45:15.214] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[29Nov2026 21:45:15.240] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29Nov2026 21:45:15.262] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29Nov2026 21:45:15.262] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29Nov2026 21:45:23.862] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[29Nov2026 21:45:23.954] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29Nov2026 21:45:23.978] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29Nov2026 21:45:23.978] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29Nov2026 21:45:44.293] [IO-Worker-8/ERROR] [net.minecraft.Util/]: Caught exception in thread Thread[#81,IO-Worker-8,5,main]
+java.lang.OutOfMemoryError: Out of stack space.
+	at MC-BOOTSTRAP/org.lwjgl@3.3.3+5/org.lwjgl.system.MemoryStack.nmalloc(MemoryStack.java:322) ~[lwjgl-3.3.3.jar%23183!/:build 5]
+	at MC-BOOTSTRAP/org.lwjgl@3.3.3+5/org.lwjgl.system.MemoryStack.malloc(MemoryStack.java:377) ~[lwjgl-3.3.3.jar%23183!/:build 5]
+	at TRANSFORMER/minecraft@1.21.1/com.mojang.blaze3d.platform.NativeImage.read(NativeImage.java:127) ~[neoforge-21.1.249.jar%23189!/:?]
+	at TRANSFORMER/warpingcameras@1.0.0/com.itzis.warpingcameras.client.ClientPhotoCache.lambda$decode$1(ClientPhotoCache.java:111) ~[%23191!/:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[29Nov2026 21:45:46.319] [IO-Worker-1/ERROR] [net.minecraft.Util/]: Caught exception in thread Thread[#57,IO-Worker-1,5,main]
+java.lang.OutOfMemoryError: Out of stack space.
+	at MC-BOOTSTRAP/org.lwjgl@3.3.3+5/org.lwjgl.system.MemoryStack.nmalloc(MemoryStack.java:322) ~[lwjgl-3.3.3.jar%23183!/:build 5]
+	at MC-BOOTSTRAP/org.lwjgl@3.3.3+5/org.lwjgl.system.MemoryStack.malloc(MemoryStack.java:377) ~[lwjgl-3.3.3.jar%23183!/:build 5]
+	at TRANSFORMER/minecraft@1.21.1/com.mojang.blaze3d.platform.NativeImage.read(NativeImage.java:127) ~[neoforge-21.1.249.jar%23189!/:?]
+	at TRANSFORMER/warpingcameras@1.0.0/com.itzis.warpingcameras.client.ClientPhotoCache.lambda$decode$1(ClientPhotoCache.java:111) ~[%23191!/:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[29Nov2026 21:45:47.319] [IO-Worker-9/ERROR] [net.minecraft.Util/]: Caught exception in thread Thread[#82,IO-Worker-9,5,main]
+java.lang.OutOfMemoryError: Out of stack space.
+	at MC-BOOTSTRAP/org.lwjgl@3.3.3+5/org.lwjgl.system.MemoryStack.nmalloc(MemoryStack.java:322) ~[lwjgl-3.3.3.jar%23183!/:build 5]
+	at MC-BOOTSTRAP/org.lwjgl@3.3.3+5/org.lwjgl.system.MemoryStack.malloc(MemoryStack.java:377) ~[lwjgl-3.3.3.jar%23183!/:build 5]
+	at TRANSFORMER/minecraft@1.21.1/com.mojang.blaze3d.platform.NativeImage.read(NativeImage.java:127) ~[neoforge-21.1.249.jar%23189!/:?]
+	at TRANSFORMER/warpingcameras@1.0.0/com.itzis.warpingcameras.client.ClientPhotoCache.lambda$decode$1(ClientPhotoCache.java:111) ~[%23191!/:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[29Nov2026 21:45:48.205] [IO-Worker-10/ERROR] [net.minecraft.Util/]: Caught exception in thread Thread[#83,IO-Worker-10,5,main]
+java.lang.OutOfMemoryError: Out of stack space.
+	at MC-BOOTSTRAP/org.lwjgl@3.3.3+5/org.lwjgl.system.MemoryStack.nmalloc(MemoryStack.java:322) ~[lwjgl-3.3.3.jar%23183!/:build 5]
+	at MC-BOOTSTRAP/org.lwjgl@3.3.3+5/org.lwjgl.system.MemoryStack.malloc(MemoryStack.java:377) ~[lwjgl-3.3.3.jar%23183!/:build 5]
+	at TRANSFORMER/minecraft@1.21.1/com.mojang.blaze3d.platform.NativeImage.read(NativeImage.java:127) ~[neoforge-21.1.249.jar%23189!/:?]
+	at TRANSFORMER/warpingcameras@1.0.0/com.itzis.warpingcameras.client.ClientPhotoCache.lambda$decode$1(ClientPhotoCache.java:111) ~[%23191!/:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[29Nov2026 21:46:12.148] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[29Nov2026 21:46:12.185] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29Nov2026 21:46:12.200] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29Nov2026 21:46:12.201] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29Nov2026 21:46:41.135] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[29Nov2026 21:46:41.213] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29Nov2026 21:46:41.230] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29Nov2026 21:46:41.231] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29Nov2026 21:46:50.606] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[29Nov2026 21:46:50.646] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29Nov2026 21:46:50.696] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29Nov2026 21:46:50.697] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29Nov2026 21:46:59.799] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[29Nov2026 21:46:59.828] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29Nov2026 21:46:59.846] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29Nov2026 21:46:59.847] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29Nov2026 21:47:01.354] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[29Nov2026 21:47:01.466] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Disconnected
+[29Nov2026 21:47:01.467] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev left the game
+[29Nov2026 21:47:01.489] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
+[29Nov2026 21:47:01.528] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[29Nov2026 21:47:01.531] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[29Nov2026 21:47:01.532] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[29Nov2026 21:47:03.294] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29Nov2026 21:47:05.490] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29Nov2026 21:47:05.500] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29Nov2026 21:47:05.549] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (New World (2)): All chunks are saved
+[29Nov2026 21:47:05.550] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[29Nov2026 21:47:05.550] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[29Nov2026 21:47:05.550] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved

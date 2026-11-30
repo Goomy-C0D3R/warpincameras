@@ -1,0 +1,6 @@
+/gamemode creative
+/tp 120 50 60
+/tp 2000 50 60
+/tp 2000 50 2000
+/time set midnight
+/time set day

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "warpingcameras:block/photo_frame"
+    },
+    "facing=east": {
+      "model": "warpingcameras:block/photo_frame",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "warpingcameras:block/photo_frame",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "warpingcameras:block/photo_frame",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["minecraft:book"]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "warpingcameras:photo_album"
+      }
+    }
+  },
+  "requirements": [
+    ["has_book", "has_the_recipe"]
+  ],
+  "rewards": {
+    "recipes": ["warpingcameras:photo_album"]
+  }
+}

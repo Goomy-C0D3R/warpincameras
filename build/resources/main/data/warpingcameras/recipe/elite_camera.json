@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "camera_upgrade",
+  "pattern": [
+    " D ",
+    "ACA",
+    " D "
+  ],
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "A": { "item": "minecraft:amethyst_shard" },
+    "C": { "item": "warpingcameras:advanced_camera" }
+  },
+  "result": {
+    "id": "warpingcameras:elite_camera",
+    "count": 1
+  }
+}

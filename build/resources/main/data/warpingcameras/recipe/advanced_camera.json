@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "camera_upgrade",
+  "pattern": [
+    " A ",
+    "GCG",
+    " A "
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "C": { "item": "warpingcameras:camera" }
+  },
+  "result": {
+    "id": "warpingcameras:advanced_camera",
+    "count": 1
+  }
+}

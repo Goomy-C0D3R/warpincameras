@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+logoFile="logo.png"
+
+description='''
+Warping Cameras lets you take in-game photos with a camera, then
+teleport back to the exact spot each photo was taken.
+
+- Cameras in three tiers, each with limited teleport charges
+- Each camera holds up to 15 photos
+- Label photos and take them out as items to trade with friends
+- Display them in wall-mounted Photo Frames
+- A placeable shared Photo Album for storing and trading photos
+'''
+
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[${neo_version},)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"

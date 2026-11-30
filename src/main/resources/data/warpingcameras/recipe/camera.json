@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "camera",
+  "pattern": [
+    "IGI",
+    "IOI",
+    "IGI"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "G": { "item": "minecraft:glass" },
+    "O": { "item": "minecraft:gold_ingot" }
+  },
+  "result": {
+    "id": "warpingcameras:camera",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "photo_frame",
+  "pattern": [
+    "SSS",
+    "SGS",
+    "SSS"
+  ],
+  "key": {
+    "S": { "item": "minecraft:stick" },
+    "G": { "item": "minecraft:glass" }
+  },
+  "result": {
+    "id": "warpingcameras:photo_frame",
+    "count": 1
+  }
+}
